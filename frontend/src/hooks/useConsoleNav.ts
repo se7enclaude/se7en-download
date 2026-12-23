@@ -128,6 +128,7 @@ export function useConsoleNav(): boolean {
     let raf = 0;
     let prev: Record<number, boolean> = {};
     let held: { dir: Dir; next: number } | null = null;
+    let away = false;
     const loop = (now: number) => {
       const gps = navigator.getGamepads ? [...navigator.getGamepads()].filter((g): g is Gamepad => !!g) : [];
       if (!gps.length) {
@@ -141,6 +142,16 @@ export function useConsoleNav(): boolean {
       const sy = g.axes[1] ?? 0;
       const dir: Dir | null =
         cur[PAD.left] || sx < -0.55 ? "left" : cur[PAD.right] || sx > 0.55 ? "right" : cur[PAD.up] || sy < -0.55 ? "up" : cur[PAD.down] || sy > 0.55 ? "down" : null;
+      // The Gamepad API keeps reporting while another window (a game) is in front: ignore it then, and on
+      // return wait until everything is released, so a button held in the game does nothing here.
+      if (document.hidden || !document.hasFocus()) away = true;
+      else if (away && !dir && !Object.keys(cur).length) away = false;
+      if (away) {
+        held = null;
+        prev = cur;
+        raf = requestAnimationFrame(loop);
+        return;
+      }
       const pressed = (i: number) => cur[i] && !prev[i];
       const any = Object.keys(cur).length > 0 || dir;
       if (any) document.documentElement.classList.add("pad-nav");
