@@ -13,3 +13,5 @@ Aucune fonction retirée. Ton historique et tes réglages sont gardés.
 
 ## Installation
 Installe ou mets à jour depuis **Seventh OS**, ou télécharge le setup ci-dessous.
+
+SHA-256 de `se7en-Setup.exe` : `e54beaa1fd73155d102611b375346a0b35b8596ba0866bbc712505889cd3b36e`
