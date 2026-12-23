@@ -60,6 +60,7 @@ export function TopBar({ onLogo }: { onLogo: () => void }) {
           <Wordmark size={22} />
         </button>
         <nav className="navpills glass">
+          <span className="key" aria-hidden="true" title="Ctrl + Maj + Tab">LB</span>
           {TABS.map((tab) => {
             const on = page === tab.id;
             return (
@@ -70,6 +71,7 @@ export function TopBar({ onLogo }: { onLogo: () => void }) {
               </button>
             );
           })}
+          <span className="key" aria-hidden="true" title="Ctrl + Tab">RB</span>
         </nav>
       </div>
       <div className="spacer" />

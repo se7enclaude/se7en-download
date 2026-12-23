@@ -1,11 +1,13 @@
 import { AlertOctagon } from "lucide-react";
 import { ReactNode, useCallback, useEffect, useState } from "react";
+import { ConsoleHints } from "./components/ConsoleHints";
 import { DropOverlay } from "./components/DropOverlay";
 import { SetupBanner } from "./components/SetupBanner";
 import { Splash } from "./components/Splash";
 import { Toasts } from "./components/Toasts";
 import { TopBar, Wordmark } from "./components/TopBar";
 import { Button, Modal } from "./components/ui";
+import { useConsoleNav } from "./hooks/useConsoleNav";
 import { SHORTCUTS, useGlobalShortcuts } from "./hooks/useShortcuts";
 import { resolveLang, translate, useT } from "./i18n";
 import { UpdateBanner } from "./components/UpdateBanner";
@@ -63,6 +65,7 @@ export function App() {
   const [splash, setSplash] = useState(splashEnabled);
   const openHelp = useCallback(() => setHelp(true), []);
   useGlobalShortcuts(openHelp);
+  const pad = useConsoleNav();
 
   useEffect(() => {
     bootstrap();
@@ -168,6 +171,7 @@ export function App() {
             );
           })}
         </main>
+        <ConsoleHints pad={pad} onHelp={openHelp} />
         <Toasts />
         <DropOverlay />
         <Modal open={help} onClose={() => setHelp(false)} eyebrow="se7en" title={t("shortcuts.title")}>

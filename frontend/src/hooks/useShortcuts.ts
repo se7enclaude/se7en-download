@@ -3,6 +3,8 @@ import { Page, useApp } from "../store/app";
 
 export const SHORTCUTS: { keys: string; key: string }[] = [
   { keys: "Ctrl + 1…9, 0", key: "shortcuts.nav" },
+  { keys: "Ctrl + Tab · LB / RB", key: "shortcuts.tabs" },
+  { keys: "← ↑ → ↓ · A", key: "shortcuts.arrows" },
   { keys: "Ctrl + ,", key: "shortcuts.settings" },
   { keys: "Ctrl + L", key: "shortcuts.logs" },
   { keys: "Ctrl + V", key: "shortcuts.paste" },
@@ -11,7 +13,7 @@ export const SHORTCUTS: { keys: string; key: string }[] = [
   { keys: "Ctrl + O", key: "shortcuts.import" },
   { keys: "Ctrl + P", key: "shortcuts.preview" },
   { keys: "?", key: "shortcuts.help" },
-  { keys: "Esc", key: "shortcuts.close" },
+  { keys: "Esc · B", key: "shortcuts.close" },
 ];
 
 // Same order as the numbered tabs (01 Télécharger … 10 Doublons; Ctrl+0 is the tenth)

@@ -2,6 +2,27 @@
 from __future__ import annotations
 
 CHANGES: dict[str, dict[str, list[str]]] = {
+    "1.8.0": {
+        "fr": ["Nouvelle interface façon console, la même famille que Seventh OS : nuit graphite, halo rouge "
+               "qui monte du bas, titres Anton, touches en relief qui s'enfoncent au clic.",
+               "L'élément choisi grossit et s'entoure d'un liseré rouge : tout se parcourt au clavier avec les "
+               "flèches, Entrée pour valider, Échap pour revenir.",
+               "Manette : croix ou stick pour se déplacer, A pour valider, B pour revenir, LB / RB pour changer "
+               "d'onglet. Ctrl + Tab fait de même au clavier.",
+               "Une barre en bas de l'écran rappelle les touches.",
+               "Plus fluide : plus de flou derrière toute la fenêtre, animations plus courtes, transitions d'écran "
+               "en glissé.",
+               "Le thème sombre redevient celui par défaut ; le thème clair reste disponible dans Réglages."],
+        "en": ["New console-style interface, the same family as Seventh OS: graphite night, a red glow rising from "
+               "the bottom, Anton titles, raised keys that press in when clicked.",
+               "The selected item grows and gets a red outline: everything can be reached with the arrow keys, "
+               "Enter to confirm, Escape to go back.",
+               "Gamepad: d-pad or stick to move, A to confirm, B to go back, LB / RB to switch tabs. "
+               "Ctrl + Tab does the same on the keyboard.",
+               "A strip at the bottom of the screen shows the keys.",
+               "Smoother: no more blur behind the whole window, shorter animations, sliding screen transitions.",
+               "The dark theme is the default again; the light theme is still available in Settings."],
+    },
     "1.7.0": {
         "fr": ["Toute l'application a été relue : une soixantaine de bugs et de lenteurs corrigés.",
                "Téléchargement : la barre de progression va bien jusqu'à 100 %, une nouvelle tentative ne reprend "

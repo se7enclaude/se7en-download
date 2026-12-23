@@ -485,6 +485,14 @@ export const en: Record<string, string> = {
   "logs.cat.gpu": "GPU",
 
   // shortcuts
+  "shortcuts.tabs": "Next / previous tab",
+  "shortcuts.arrows": "Move between buttons, confirm",
+  "hints.tabs": "Tabs",
+  "hints.move": "Move",
+  "hints.ok": "Select",
+  "hints.back": "Back",
+  "hints.help": "Shortcuts",
+  "hints.pad": "Controller connected",
   "shortcuts.title": "Shortcuts",
   "shortcuts.nav": "Go to tab 1 to 9",
   "shortcuts.logs": "Open logs",

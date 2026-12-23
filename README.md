@@ -84,13 +84,16 @@ sont téléchargés une fois (releases officielles, SHA-256 vérifié) et gardé
 Pour publier : augmenter `__version__` dans `backend/medialab/__init__.py`, écrire `packaging/notes.md`,
 lancer `build.ps1` puis `publish.ps1` (GitHub CLI connecté : `build\tools\gh\bin\gh.exe auth login`).
 
-## 4. Identité visuelle (se7en Design System)
+## 4. Identité visuelle (DA « console » de Seventh OS)
 
-L'interface applique le design system fourni (`design-system/`, copie de référence) :
-noir cinéma (`#050505`), un seul accent rouge signal (`#F22B2B`, le « 7 »), Syne 800 pour les titres,
-Geist / Geist Mono pour l'interface (polices embarquées, fonctionne hors ligne), angles quasi carrés,
-libellés MONO MAJUSCULES, lignes de balayage, repères HUD, champ de pixels réactif au curseur et motif
-**pixel-resolve** (un média part de gros pixels et se résout net).
+Depuis 1.8, l'interface suit la DA commune des apps Seventh OS (`frontend/src/styles/console.css`, chargé après
+`global.css` et `glass.css`) : nuit graphite (`#07080B`, coques `#15171D / #1C1F27 / #252934`), trame de points,
+halo de la couleur de l'app (`#F2564B`) qui monte du bas, titres Anton en majuscules, texte Manrope (polices
+embarquées), touches en relief qui s'enfoncent, keycaps (LB / RB, A, B) dans la barre du haut et la barre du bas.
+L'élément choisi grossit avec un liseré rouge ; navigation aux flèches et à la manette (`hooks/useConsoleNav.ts` :
+croix / stick, A valider, B retour, LB / RB onglets ; Ctrl + Tab au clavier). Animations sur `transform` / `opacity`
+uniquement, sans flou sur les grandes surfaces ; `prefers-reduced-motion` et « Réduire les animations » respectés.
+Thème clair disponible (« console claire »), le sombre est celui par défaut.
 
 **Animation de lancement « se7en »** (`frontend/src/components/Splash.tsx`, portée du kit) : curseur rouge →
 le mot se résout en 9 étapes de pixels (144p → 4K) sous une ligne de scan rouge → balayage de lumière →

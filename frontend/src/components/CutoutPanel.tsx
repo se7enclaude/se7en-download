@@ -55,8 +55,8 @@ export function CutoutPanel({ notches, radius = 30, className = "", style, child
       {children}
       {d && (
         <svg className="cutout-edge" width={size.w} height={size.h} aria-hidden="true">
-          <path d={d} fill="none" stroke="rgba(255,255,255,.16)" strokeWidth="14" />
-          <path d={d} fill="none" stroke="rgba(255,255,255,.62)" strokeWidth="2.5" />
+          <path d={d} fill="none" stroke="rgba(242,86,75,.10)" strokeWidth="10" />
+          <path d={d} fill="none" stroke="rgba(255,255,255,.16)" strokeWidth="1.5" />
         </svg>
       )}
     </div>
