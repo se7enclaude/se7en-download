@@ -2,6 +2,14 @@
 from __future__ import annotations
 
 CHANGES: dict[str, dict[str, list[str]]] = {
+    "1.8.1": {
+        "fr": ["Manette : elle est ignorée quand se7en n'est pas au premier plan. Jouer à un jeu ne change plus "
+               "d'onglet et ne clique plus dans se7en ouvert derrière.",
+               "Au retour dans se7en, une touche encore tenue ne déclenche rien tant qu'elle n'est pas relâchée."],
+        "en": ["Gamepad: it is ignored when se7en is not the active window. Playing a game no longer switches tabs "
+               "or clicks in se7en open behind it.",
+               "Back in se7en, a button still held does nothing until it is released."],
+    },
     "1.8.0": {
         "fr": ["Nouvelle interface façon console, la même famille que Seventh OS : nuit graphite, halo rouge "
                "qui monte du bas, titres Anton, touches en relief qui s'enfoncent au clic.",

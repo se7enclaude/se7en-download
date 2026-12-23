@@ -1,17 +1,15 @@
-## se7en Download 1.8.0 — Nouvelle interface façon console
+## se7en Download 1.8.1
 
-se7en prend la même allure que **Seventh OS** : on dirait un jeu lancé depuis la console.
+Correctif de la navigation à la manette arrivée avec la 1.8.0.
 
-- **Nouvelle interface façon console** : nuit graphite avec une trame de points, halo rouge qui monte du bas, grands titres Anton, touches en relief qui s'enfoncent au clic, cartes arrondies.
-- **Le choix se voit** : l'élément sélectionné grossit et s'entoure d'un liseré rouge. Tout se parcourt au clavier : flèches pour se déplacer, Entrée pour valider, Échap pour revenir.
-- **Manette** : croix ou stick pour se déplacer, A pour valider, B pour revenir, LB / RB pour changer d'onglet. Au clavier, Ctrl + Tab fait de même.
-- **Barre des touches** en bas de l'écran, et les raccourcis toujours à portée avec « ? ».
-- **Plus fluide** : plus de flou derrière toute la fenêtre, animations plus courtes, passage d'un onglet à l'autre en glissé.
-- Le thème sombre redevient celui par défaut ; le thème clair reste disponible dans Réglages › Général.
+- **Manette ignorée en arrière-plan** : jouer à un jeu avec la manette ne change plus d'onglet et ne clique plus dans se7en ouvert derrière.
+- **Retour dans se7en** : une touche encore tenue ne déclenche rien tant qu'elle n'est pas relâchée.
 
-Aucune fonction retirée. Ton historique et tes réglages sont gardés.
+À savoir : dans Lecteur, Découper et Sous-titres, les flèches du clavier servent à avancer dans la vidéo ; pour passer d'une touche à l'autre, utilise Tab.
+
+La nouvelle interface façon console est décrite dans la [version 1.8.0](https://github.com/se7enclaude/se7en-download/releases/tag/v1.8.0). Ton historique et tes réglages sont gardés.
 
 ## Installation
 Installe ou mets à jour depuis **Seventh OS**, ou télécharge le setup ci-dessous.
 
-SHA-256 de `se7en-Setup.exe` : `e54beaa1fd73155d102611b375346a0b35b8596ba0866bbc712505889cd3b36e`
+SHA-256 de `se7en-Setup.exe` : `d3377695537f439d39de979bfaf346aa733504d3239fd999d2f547c8075620f4`
